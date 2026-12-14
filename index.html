@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bakso Sultan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <h1>Bakso<br>Sultan</h1>
+        <p class="hero-tagline">Bakso pilihan untuk menemani harimu.</p>
+        <div class="hero-actions">
+          <a class="pill-button" href="#cabang">Pilih cabang</a>
+          <p class="hero-note">Pesanan dikirim lewat WhatsApp.</p>
+        </div>
+      </div>
+
+      <svg class="bowl" viewBox="0 0 400 340" role="img" aria-label="Semangkuk bakso hangat">
+        <path class="steam" d="M150 118 C128 96 172 76 150 44"/>
+        <path class="steam" d="M200 104 C178 80 224 58 200 22"/>
+        <path class="steam" d="M252 118 C230 96 274 76 252 44"/>
+
+        <circle cx="140" cy="158" r="44" fill="#c9d0f5"/>
+        <circle cx="205" cy="146" r="50" fill="#dde1f9"/>
+        <circle cx="270" cy="160" r="42" fill="#c9d0f5"/>
+        <g fill="#9aa6e6">
+          <circle cx="124" cy="140" r="2.5"/><circle cx="152" cy="132" r="2"/>
+          <circle cx="188" cy="124" r="2.5"/><circle cx="222" cy="130" r="2"/>
+          <circle cx="206" cy="112" r="2"/><circle cx="262" cy="144" r="2.5"/>
+        </g>
+
+        <path d="M56 176 H344 C344 262 282 312 200 312 C118 312 56 262 56 176 Z" fill="#f8f8ff"/>
+        <rect x="44" y="164" width="312" height="22" rx="11" fill="#f8f8ff"/>
+        <path d="M92 222 C132 264 268 264 308 222" fill="none" stroke="#1c39bb" stroke-opacity="0.22" stroke-width="6" stroke-linecap="round"/>
+        <rect x="140" y="306" width="120" height="14" rx="7" fill="#c9d0f5"/>
+      </svg>
+    </div>
+  </header>
+
+  <main class="wrap branches" id="cabang">
+    <div class="section-heading">
+      <h2>Pilih cabang untuk memesan</h2>
+      <p>Menu dan harga bisa berbeda di tiap cabang.</p>
+    </div>
+
+    <div class="branch-grid">
+      <a href="utama.html" class="branch-card">
+        <div class="branch-icon" aria-hidden="true">🍜</div>
+        <span class="tag">Cabang utama</span>
+        <h3>Bakso Sultan</h3>
+        <span class="place">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Lubuk Saung
+        </span>
+        <span class="branch-link">Lihat menu</span>
+      </a>
+
+      <a href="cabang.html" class="branch-card">
+        <div class="branch-icon" aria-hidden="true">🍜</div>
+        <span class="tag">Cabang kedua</span>
+        <h3>Bakso Sultan 2</h3>
+        <span class="place">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Karang Suci
+        </span>
+        <span class="branch-link">Lihat menu</span>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Bakso Sultan</p>
+  </footer>
+
+</body>
+</html>
